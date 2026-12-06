@@ -3800,7 +3800,7 @@ export function BinderyApp() {
                 {BATCH_MENU_LABEL}
               </button>
               {location.protocol !== "file:" ? (
-                <a href="stitch.html" download="stitch.html">Download HTML</a>
+                <a href={`${import.meta.env.BASE_URL}stitch.html`} download="stitch.html">Download HTML</a>
               ) : null}
               <button
                 type="button"

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://stitch-m4b.grok.me"><strong>Open the live app</strong></a>
+  <a href="https://wyatt-davis.github.io/Stitch/"><strong>Open the live app</strong></a>
 </p>
 
 <table>
@@ -41,7 +41,7 @@
 
 ### On the website
 
-1. Open [stitch-m4b.grok.me](https://stitch-m4b.grok.me).
+1. Open [wyatt-davis.github.io/Stitch](https://wyatt-davis.github.io/Stitch/).
 2. Drop the chapter MP3s, a cover image, or a folder. You can also click the box and choose files.
 3. Check the chapter names, title, author, and narrator. Drag a row to reorder it.
 4. Click **Stitch It**.

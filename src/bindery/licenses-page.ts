@@ -98,7 +98,7 @@ export function renderLicensesHtml(components: LicenseComponent[]): string {
     <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
     <link rel="icon" type="image/x-icon" href="./favicon.ico" sizes="32x32" />
     <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
-    <link rel="stylesheet" href="/src/licenses.css" />
+    <link rel="stylesheet" href="./src/licenses.css" />
   </head>
   <body>
     <main class="page">
