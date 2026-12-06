@@ -1,0 +1,87 @@
+{
+  "totalSeconds": 29286.66,
+  "chapters": [
+    {
+      "title": "Prologue",
+      "startSeconds": 0,
+      "lengthShown": "38:53"
+    },
+    {
+      "title": "Day 1 - Evening",
+      "startSeconds": 2333.5,
+      "lengthShown": "49:57"
+    },
+    {
+      "title": "Day 2 - Morning",
+      "startSeconds": 5330.8,
+      "lengthShown": "2:19:14"
+    },
+    {
+      "title": "Day 2 - Afternoon",
+      "startSeconds": 13684.7,
+      "lengthShown": "29:57"
+    },
+    {
+      "title": "Day 3 - Morning",
+      "startSeconds": 15481.7,
+      "lengthShown": "27:30"
+    },
+    {
+      "title": "Day 3 - Evening",
+      "startSeconds": 17132,
+      "lengthShown": "2:01:40"
+    },
+    {
+      "title": "Day 4 - Afternoon",
+      "startSeconds": 24431.8,
+      "lengthShown": "46:59"
+    },
+    {
+      "title": "Day 6 - Evening",
+      "startSeconds": 27251.1,
+      "lengthShown": "33:56"
+    }
+  ],
+  "parts": [
+    {
+      "frames": 89328,
+      "mediaMarkersRaw": "<Markers><Marker><Name>Prologue</Name><Time>0:00.000</Time></Marker></Markers>"
+    },
+    {
+      "frames": 114000,
+      "mediaMarkersRaw": "<Markers><Marker><Name>Day 1 - Evening</Name><Time>0:00.034</Time></Marker></Markers>"
+    },
+    {
+      "frames": 120000,
+      "mediaMarkersRaw": "<Markers><Marker><Name>Day 2 - Morning</Name><Time>0:19.375</Time></Marker></Markers>"
+    },
+    {
+      "frames": 120000,
+      "mediaMarkersRaw": "<Markers><Marker><Name>      Day 2 - Morning (00:00)</Name><Time>0:00.000</Time></Marker></Markers>"
+    },
+    {
+      "frames": 100000,
+      "mediaMarkersRaw": "<Markers><Marker><Name>Day 2 - Afternoon</Name><Time>35:03.887</Time></Marker></Markers>"
+    },
+    {
+      "frames": 80000,
+      "mediaMarkersRaw": "<Markers><Marker><Name>Day 3 - Morning</Name><Time>21:28.642</Time></Marker></Markers>"
+    },
+    {
+      "frames": 90000,
+      "mediaMarkersRaw": "<Markers><Marker><Name>Day 3 - Evening</Name><Time>14:09.146</Time></Marker></Markers>"
+    },
+    {
+      "frames": 150000,
+      "mediaMarkersRaw": "<Markers><Marker><Name>      Day​ 3　- Evening (00:00)</Name><Time>0:00.000</Time></Marker></Markers>"
+    },
+    {
+      "frames": 140000,
+      "mediaMarkersRaw": "<Markers><Marker><Name>Day 4 - Afternoon</Name><Time>31:19.558</Time></Marker></Markers>"
+    },
+    {
+      "frames": 117802,
+      "mediaMarkersRaw": "<Markers><Marker><Name>Day 6 - Evening</Name><Time>17:21.716</Time></Marker></Markers>"
+    }
+  ]
+}

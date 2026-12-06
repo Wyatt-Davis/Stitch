@@ -1,0 +1,6 @@
+{
+  // Library-only typecheck with NO Node types: proves src/ uses browser-safe APIs only.
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "types": [] },
+  "include": ["src"]
+}

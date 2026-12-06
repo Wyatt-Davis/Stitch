@@ -1,0 +1,20 @@
+--- grok-upload/design-spec-v2.md	2026-11-22 01:51:09.744990455 -0700
++++ design-spec-v2.md	2026-11-22 03:31:27.125117252 -0700
+@@ -60,10 +60,15 @@
+ 
+ ## 5. Error copy (engine code → words on screen)
+ - NO_SPACE: "Not enough free space. Free up about {size} and try again." (checked before starting)
+-- BAD_FILE: "{chapter name} couldn't be read. Remove it and try again."
+-- NOT_MP3: "Only MP3 files can be added."
++- BAD_FILE during making (backup check): banner "{chapter name} couldn't be read. Remove it and try again."
+ - OUT_OF_MEMORY: "This book is too big for this browser. Try Chrome on a computer."
+ - CANCELLED: nothing; return to the ready state.
++- Per-file results from the engine, checked the moment files are dropped so bad rows appear before anyone presses the button (shown on that file's row, never as a banner; rejected rows are left out of the book, warned rows stay in):
++  - EMPTY_FILE (reject): row in danger color, "This file is empty."
++  - NOT_AUDIO (reject, e.g. a renamed WAV or text file): "This isn't an MP3 file."
++  - BAD_FILE (reject): "Couldn't read this file."
++  - TRUNCATED (warn, file ends early): row stays normal, the length shows in danger color with a small alert icon, and under the name: "This file seems cut off. Check that it plays all the way through." The note above the button adds: "1 file seems cut off."
++  The list footer counts only included chapters. Rejected rows sit at their sort position, show a × to dismiss, and never block the button.
+ - UNKNOWN: "Something went wrong while making your audiobook. Try again."
+ Never shown on screen: AAC, kbps, bitrate, codec, OPFS, WebCodecs, quota, worker, encode, mux.
+ 

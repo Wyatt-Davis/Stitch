@@ -1,0 +1,35 @@
+{
+  "name": "@bindery/engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser pipeline for Bindery: MP3 inspection, streaming decode/resample, AAC encode (WebCodecs or ffmpeg.wasm), and a streaming M4B muxer with chapters and iTunes metadata.",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "UNLICENSED",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.lib.json && tsc -p tsconfig.json",
+    "test": "npm run typecheck && tsx --test --test-concurrency=1 test/unit/*.test.ts test/integration/*.test.ts",
+    "test:long": "tsx --test test/long/long-books.test.ts",
+    "test:huge": "tsx --test test/long/huge-co64.test.ts",
+    "test:book": "tsx --test test/long/buried-giant.test.ts",
+    "test:all": "npm test && npm run test:book && npm run test:long && npm run test:huge",
+    "test:browser": "tsx test/browser/run.ts --browser chrome && tsx test/browser/run.ts --browser firefox",
+    "test:engine-all": "tsx test/engineAll.ts && bash test/verify-engine.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "playwright": "^1.65.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "@ffmpeg/core": "0.12.10",
+    "mpg123-decoder": "1.0.3"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./vite": "./src/vite.ts",
+    "./worker": "./src/worker.ts"
+  }
+}
