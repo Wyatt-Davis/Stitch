@@ -55,45 +55,4 @@ Chrome or Safari is the fast path. Another browser may say it can't do this, or 
 
 ## Privacy
 
-Stitch runs in your browser. There is no account.
-
-- Audio files never leave the device.
-- No tracking and no analytics.
-- Recent books are saved in this browser's IndexedDB (`stitch-recent`). The list keeps 5. Clear them from Recent books.
-- A finished chapter-name lookup is kept in `localStorage` (`stitch.lookups.v1`). The list keeps 40.
-- The title and author are sent online, to find chapter names and a cover.
-- If storage is blocked, the page still runs and forgets those saved books when you leave.
-
-## Run it locally
-
-```bash
-npm install
-npm run dev
-```
-
-The dev server is at [http://localhost:8080](http://localhost:8080).
-
-```bash
-npm run build
-```
-
-Builds the site with Vite, then writes `public/stitch.html`, the single-file download.
-
-```bash
-npm run preview
-```
-
-Serves the production build at [http://127.0.0.1:8081](http://127.0.0.1:8081).
-
-```bash
-npm run typecheck
-npm test
-```
-
-`npm run preview:restart` stops whatever is using port 8081 and starts the preview again. `npm run preview:stop` stops it.
-
-## Tech stack
-
-- The page is React 19 and TypeScript, built with Vite 8 and Tailwind CSS 4. The wordmark is Shrikhand. The rest of the type is Inter.
-- `packages/engine` (`@bindery/engine`) inspects the MP3s, decodes them with mpg123-decoder, encodes AAC with WebCodecs or ffmpeg.wasm (`@ffmpeg/core`), and muxes an M4B with chapters and metadata.
-- A chapter-name match can come from Audible, Hoopla, or MusicBrainz. The audio is compared with that listing on the device.
+Stitch runs in your browser, with no account, tracking or analytics. Audio never leaves your device; only the title and author are sent online to find chapter names and a cover.
