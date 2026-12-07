@@ -183,3 +183,20 @@ test("axe-core reports no violations on the empty, ready, done, and dialog state
     await browser.close();
   }
 });
+
+test("batch is a How it works step, not a menu item", { timeout: 60_000 }, async () => {
+  const { browser, page } = await openApp();
+  try {
+    await page.getByRole("button", { name: "Menu" }).click();
+    assert.doesNotMatch(await page.locator("#app-menu").innerText(), /batch|choose a folder/i);
+    await page.getByRole("button", { name: "How it works", exact: true }).click();
+    const dialog = page.getByRole("dialog");
+    await dialog.waitFor();
+    assert.equal(await dialog.locator("h3").count(), 0);
+    assert.equal(await dialog.locator("button", { hasText: /choose a folder/i }).count(), 0);
+    const steps = await dialog.locator("li").allInnerTexts();
+    assert.equal(steps.filter((step) => /batch/i.test(step)).length, 1);
+  } finally {
+    await browser.close();
+  }
+});

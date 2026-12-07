@@ -10,7 +10,6 @@ import { binderyError, cleanupOnce, isOfflineBundle, loadEngine } from "./engine
 import { acceptedDropFiles, filesFromDataTransfer, filesFromList, isAlreadyM4b, partitionExtensionless } from "./files";
 import {
   BATCH_EMPTY_NOTE,
-  BATCH_PICK_LABEL,
   batchPrefix,
   batchReplacesDropBox,
   batchSummary,
@@ -3915,19 +3914,8 @@ export function BinderyApp() {
                   <li>Check chapter order, title, author, and cover.</li>
                   <li>Click <strong>Stitch It</strong>.</li>
                   <li>Download your M4B.</li>
+                  <li>To batch, drop a folder with one subfolder per book.</li>
                 </ul>
-                <h3>Batch</h3>
-                <p>Pick a folder with one subfolder per book. Stitch makes each book in turn, in series order.</p>
-                <button
-                  type="button"
-                  className="text-btn how-action"
-                  onClick={() => {
-                    openBatchPicker();
-                    closeDialog();
-                  }}
-                >
-                  {BATCH_PICK_LABEL}
-                </button>
               </>
             ) : note === "privacy" ? (
               <>
