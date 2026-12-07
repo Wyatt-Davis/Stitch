@@ -13,7 +13,7 @@ export interface BatchGroup<T extends BatchFile> {
 
 export type BatchStatus = "queued" | "working" | "done" | "failed";
 
-export const BATCH_MENU_LABEL = "Batch (folder)";
+export const BATCH_PICK_LABEL = "Choose a folder";
 export const BATCH_EMPTY_NOTE = "No audiobooks found in that folder.";
 export const ALREADY_M4B_LABEL = "Already M4B";
 

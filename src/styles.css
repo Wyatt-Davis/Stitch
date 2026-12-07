@@ -1528,6 +1528,16 @@ button.name:hover,button.name:focus-visible {
   font-size:15px;
   line-height:22px;
 }
+.how-dialog h3 {
+  color:var(--text);
+  margin:18px 0 6px;
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+}
+.how-dialog .how-action {
+  margin-top:4px;
+}
 .how-dialog.recent {
   max-height:min(520px,100dvh - 48px);
   overflow:auto;
